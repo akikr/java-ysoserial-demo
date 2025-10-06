@@ -1,7 +1,8 @@
 # Java Deserialization Vulnerability Demo
 
 This project demonstrates the Java deserialization vulnerability.
-It is based on the article: [Serialization and deserialization in Java](https://snyk.io/blog/serialization-and-deserialization-in-java/).
+
+It is based on the article: [Serialization and deserialization in Java](https://snyk.io/blog/serialization-and-deserialization-in-java/)
 
 ## What is Java Serialization and Deserialization?
 
