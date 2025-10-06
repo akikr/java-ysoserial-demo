@@ -1,7 +1,7 @@
 # Java Deserialization Vulnerability Demo
 
 This project demonstrates the Java deserialization vulnerability.
-It is based on the article: [Serialization and deserialization in Java: explaining the Java deserialize vulnerability](https.snyk.io/blog/serialization-and-deserialization-in-java-explaining-the-java-deserialize-vulnerability/).
+It is based on the article: [Serialization and deserialization in Java: explaining the Java deserialize vulnerability](https://snyk.io/blog/serialization-and-deserialization-in-java-explaining-the-java-deserialize-vulnerability/).
 
 ## What is Java Serialization and Deserialization?
 
@@ -53,3 +53,4 @@ The best way to prevent this vulnerability is to avoid deserializing objects fro
 *   **Use serialization filters:** Java 9 and later versions provide a mechanism for filtering incoming serialized data. You can create a filter that allows only specific classes to be deserialized.
 *   **Override the `readObject()` method:** You can override the `readObject()` method in your serializable classes to prevent them from being deserialized.
 
+Reference repo: [ysoserial](https://github.com/frohoff/ysoserial)
